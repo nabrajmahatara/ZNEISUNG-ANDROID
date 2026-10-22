@@ -1,0 +1,19 @@
+{
+  "name": "zneisung-cloud",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "check:atlas": "node check-atlas.js",
+    "test:atlas": "node atlas-integration.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "argon2": "^0.45.1",
+    "mongodb": "^6.20.0"
+  }
+}
