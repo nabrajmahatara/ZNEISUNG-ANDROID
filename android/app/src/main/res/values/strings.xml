@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ZNEISUNG</string>
+    <string name="title_activity_main">ZNEISUNG</string>
+    <string name="package_name">app.zneisung.player</string>
+    <string name="custom_url_scheme">app.zneisung.player</string>
+</resources>
